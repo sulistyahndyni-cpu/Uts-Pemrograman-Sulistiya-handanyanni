@@ -6,4 +6,4 @@
 - Toko  : Sulis Pashion
 
 ## Cara menjalankan
-python uts_pi1a_260305009_Sulistiya.py
+python Laporan_UTS-PI1A_260305009_Sulistiya_Handayani.py
